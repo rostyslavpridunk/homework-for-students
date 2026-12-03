@@ -12,4 +12,11 @@ function subtract(x, y) {
     return x - y;
 }
 
+function calculate(a, b, callback) {
+    return callback(a, b);
+}
+
+console.log(calculate(10, 4, add));
+console.log(calculate(10, 4, subtract));
+
 
